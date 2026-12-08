@@ -1,0 +1,9 @@
+[package]
+name = "crosscheck"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fips205 = "=0.5.0"
+hex = "0.4"
+slh-dsa = "=0.2.0"

@@ -1,0 +1,22 @@
+# Build output
+.build/
+.swiftpm/
+crosscheck/target/
+ios/build/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Test keys: enclave key handles tied to one device. Never commit keys.
+keys*/
+
+# Local test output
+batch/
+ios/phone/
+*.log
+timing*.tsv
+
+# Compiled probes
+probe/probe
+probe/other_process
+probe/other_process_noprompt
